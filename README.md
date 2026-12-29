@@ -1,4 +1,4 @@
-# FIUFRI: say "view free"
+# FIUFRI: think "view free"
 
 Design demo of an animated wordmark, in two versions.
 
